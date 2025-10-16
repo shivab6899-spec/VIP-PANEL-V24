@@ -1,7 +1,7 @@
 {
   "showDialog": false,
   "appVersionCode": 1,
-  "messageText": "Oops! ⏰ This app has expired. Please update to the latest version.",
+  "messageText": "Oops! ⏰ THE VIP PANEL V24 expired. Please update to the latest version.",
   "updateButtonText": "Update",
   "updateButtonLink": "https://google.com",
   "updateButtonGradientStartColor": "#1E88E5",
